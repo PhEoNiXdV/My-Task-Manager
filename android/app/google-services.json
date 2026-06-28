@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "761543610388",
+    "project_id": "lat-best",
+    "storage_bucket": "lat-best.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:761543610388:android:54e53b498ee0677c0bd701",
+        "android_client_info": {
+          "package_name": "com.example.login"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQcQ_Ku426HRF5iaiMLRaF_6fhCG0GzXs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
